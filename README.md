@@ -1,13 +1,26 @@
 # qanun-rag
 
+> Bu sistem hüquqi məsləhət vermir.
+
 ## Problem
-What do we predict, for whom, and why?
+İşçi və işəgötürən gündəlik dildə sual verir, amma Əmək Məcəlləsində
+lazımi maddəni tapmaqda çətinlik çəkir.
 
-## Data
-Source, size, and what one row/sample is.
+## Giriş və çıxış
+- Giriş: Azərbaycan dilində mətn sualı
+- Çıxış: cavab, maddə nömrəsi, mənbənin tarixi
+- Bazada cavab yoxdursa: "tapılmadı"
 
-## Split and leakage risks
+## Uğur meyarları (ilkin hədəf, baseline-dan sonra dəqiqləşəcək)
+| Mərhələ | Metrika | Hədəf |
+|---|---|---|
+| Axtarış | Recall@5 | >= 0.85 |
+| Axtarış | MRR | >= 0.70 |
+| Cavab | Maddəyə sadiqlik | >= 0.90 |
+| İmtina | Cavabsız suallarda "tapılmadı" | >= 0.80 |
 
-## Metric and baseline
+## Əhatədən kənar
+Digər qanunlar, hüquqi məsləhət, sənəd hazırlamaq, şəkil və video.
 
-## Results and error analysis
+## Əsas risklər
+Yanlış maddə, buraxılmış istisna, köhnəlmiş redaksiya.
