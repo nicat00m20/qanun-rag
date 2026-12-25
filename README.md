@@ -25,3 +25,13 @@ Digər qanunlar, hüquqi məsləhət, sənəd hazırlamaq, şəkil və video.
 ## Əsas risklər
 Yanlış maddə, buraxılmış istisna, köhnəlmiş redaksiya.
 - Əmək Məcəlləsinin əlavələri hələ bazada deyil.
+
+## Axtarış nəticələri (40 sual)
+| Sistem | Recall@5 | MRR |
+|---|---|---|
+| BM25 (4 hərflik prefiks) | 0.65 | 0.45 |
+| multilingual-e5-base | 0.55 | 0.44 |
+| Hibrid (RRF) | 0.75 | 0.55 |
+
+Etiketlər pooling ilə yoxlanılıb, hüquqşünas tərəfindən təsdiqlənməyib.
+Dəst kiçikdir, rəqəmlər ilkindir.
