@@ -15,7 +15,10 @@ def split():
     return dev, test
 
 def report(name, search, questions):
-    ranks = [search(q["question"]).index(q["article"]) + 1 for q in questions]
+    ranks = []
+    for q in questions:
+        found = search(q["question"])
+        ranks.append(min(found.index(a) for a in q.get("gold", [q["article"]])) + 1)
     n = len(ranks)
     r5 = sum(r <= 5 for r in ranks) / n
     mrr = sum(1 / r for r in ranks) / n

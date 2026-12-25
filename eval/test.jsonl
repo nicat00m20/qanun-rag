@@ -1,5 +1,5 @@
 {"question": "Məni başqa şöbəyə ya da fərqli işə salmaq istəsələr, mən deməsəm məcbur edə bilərlər?", "article": "59"}
-{"question": "Şirkətdə vəzifəm dəyişəndə köhnə kağıza düzəliş edirlər, yoxsa təzə müqavilə bağlanır?", "article": "59"}
+{"question": "Şirkətdə vəzifəm dəyişəndə köhnə kağıza düzəliş edirlər, yoxsa təzə müqavilə bağlanır?", "article": "59", "gold": ["59"]}
 {"question": "Maaşım mütləq banka köçürülməlidir, yoxsa əlimə nağd pul verə bilərlər?", "article": "12"}
 {"question": "Şikayət ərizəsi yazsam, rəhbərlik ona vaxtında baxmalıdır?", "article": "12"}
 {"question": "İstirahətə çıxanda şirkət öz hesabına sanatoriya pulu ya da əlavə yardım verə bilər?", "article": "145"}
@@ -11,7 +11,7 @@
 {"question": "Ştatı ixtisara salsalar ya da işimi pis gördüyümü desələr, bunu sübut etməlidirlər?", "article": "71"}
 {"question": "Səhvimə görə məni qovmaq istəsələr, mütləq işdə nəsə pozulmalı ya da ziyan dəyməlidir?", "article": "71"}
 {"question": "İşləmək üçün lazım olan alətləri, paltarı və sənədləri vaxtında verməlidirlər?", "article": "54"}
-{"question": "İcazəsiz-filansız iş şəraitimi birtərəfli dəyişə bilərlər?", "article": "54"}
+{"question": "İcazəsiz-filansız iş şəraitimi birtərəfli dəyişə bilərlər?", "article": "54", "gold": ["54", "56"]}
 {"question": "Təhlükəsizlik qaydalarını kobud pozub camaatın həyatını təhlükəyə atanı həbsə sala bilərlər?", "article": "313"}
 {"question": "Qanunları ağır şəkildə pozan rəhbərə ya da işçiyə cinayət işi açıla bilər?", "article": "313"}
 {"question": "On altı yaşım olanda işə girmək üçün valideynimdən kağız lazımdır?", "article": "46"}
@@ -21,21 +21,21 @@
 {"question": "Dininə, millətinə ya da harada yaşadığına görə adamı işdən kənarlaşdırmaq olar?", "article": "16"}
 {"question": "Əlilliyi olan adamı razılığı olmadan başqa yerə keçirmək düzgündür?", "article": "16"}
 {"question": "Müfəttişin verdiyi göstərişə əməl etməsək nə olar?", "article": "15"}
-{"question": "Dövlət yoxlamasının qərarından narazı qalsaq, hara şikayət edə bilərik?", "article": "15"}
+{"question": "Dövlət yoxlamasının qərarından narazı qalsaq, hara şikayət edə bilərik?", "article": "15", "gold": ["15", "235"]}
 {"question": "Sənədlərə elektron imza atılandan nə vaxt sonra işə başlamış sayılırıq?", "article": "49"}
 {"question": "Yeni MMC açılanda ilk müqavilə nə vaxt qüvvəyə minir?", "article": "49"}
 {"question": "Adi işçiyə ən azı neçə günlük ödənişli istirahət düşür?", "article": "114"}
-{"question": "İstirahət vaxtı bayram gününə düşsə, günlərim batır, yoxsa uzadılır?", "article": "114"}
+{"question": "İstirahət vaxtı bayram gününə düşsə, günlərim batır, yoxsa uzadılır?", "article": "114", "gold": ["114", "105"]}
 {"question": "Universitetdə imtahan verəndə işdən buraxılan günlərə pul yazılır?", "article": "123"}
 {"question": "Diplom işimi yazmaq və müdafiə etmək vaxtı maaşım ödəniləcək?", "article": "123"}
-{"question": "Qanunsuz tətili davam etdirənlərdən dəyən ziyan necə alınır?", "article": "286"}
+{"question": "Qanunsuz tətili davam etdirənlərdən dəyən ziyan necə alınır?", "article": "286", "gold": ["286", "278"]}
 {"question": "Başqa şirkət tətili maliyyələşdirsə, ziyanı tam ödəməli olacaq?", "article": "286"}
 {"question": "Xarici vətəndaş burada işləyəndə yerli işçidən artıq hüququ ola bilər?", "article": "13"}
 {"question": "Əcnəbi işçini götürmək üçün mütləq icazə kağızı alınmalıdır?", "article": "13"}
 {"question": "Qəza ya da sel olanda iş saatından sonra da saxlaya bilərlər?", "article": "101"}
 {"question": "İşıq, su ya da rabitə qırılanda təcili işə çağırmaq olar?", "article": "101"}
 {"question": "Zərərli sexə girəndə həkim yoxlamasının pulunu özüm ödəməliyəm?", "article": "226"}
-{"question": "Həkim komissiyasının dediyini etməsəm, məni işdən uzaqlaşdıra bilərlər?", "article": "226"}
+{"question": "Həkim komissiyasının dediyini etməsəm, məni işdən uzaqlaşdıra bilərlər?", "article": "226", "gold": ["226", "62"]}
 {"question": "Ağır və ya yeraltı işdə işləyənlərə əlavə istirahət ən azı neçə gün olur?", "article": "115"}
 {"question": "Hansı sahələrin əlavə istirahət alacağını kim müəyyən edir?", "article": "115"}
 {"question": "Bakıda ən dadlı şaurmanı harada yemək olar?", "article": null}
