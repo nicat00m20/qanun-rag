@@ -24,3 +24,4 @@ Digər qanunlar, hüquqi məsləhət, sənəd hazırlamaq, şəkil və video.
 
 ## Əsas risklər
 Yanlış maddə, buraxılmış istisna, köhnəlmiş redaksiya.
+- Əmək Məcəlləsinin əlavələri hələ bazada deyil.
